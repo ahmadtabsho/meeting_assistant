@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.Python
+env/
+venv/
+.venv/
+ENV/
+.env
+.vscode/
+.idea/
+.pytest_cache/
+.DS_Store
+dist/
+build/
+__pycache__/
+
+# Sessions, recordings and logs (never commit)
+auth*.json
+*.wav
+meeting_log_*.txt
